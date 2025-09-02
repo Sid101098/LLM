@@ -1,0 +1,42 @@
+
+John Doe - Senior Software Engineer
+Email: john.doe@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe
+
+SUMMARY:
+Experienced software engineer with 5+ years in full-stack development, 
+specializing in Python, machine learning, and cloud technologies.
+
+EXPERIENCE:
+
+Senior Software Engineer at Tech Innovations Inc. (2020-Present)
+- Led development of machine learning pipeline using Python and PyTorch
+- Improved system performance by 40% through optimization techniques
+- Managed team of 5 developers using Agile methodologies
+- Implemented CI/CD pipelines with Docker and Kubernetes
+
+Software Developer at Data Systems Corp. (2018-2020)
+- Built RESTful APIs with FastAPI and Django frameworks
+- Developed cloud solutions on AWS (EC2, S3, Lambda, RDS)
+- Created data processing scripts in Python for ETL pipelines
+- Collaborated with data science team on ML model deployment
+
+TECHNICAL SKILLS:
+Programming: Python, JavaScript, Java, SQL, TypeScript
+Frameworks: PyTorch, TensorFlow, Django, React, FastAPI
+Tools: Docker, Kubernetes, AWS, Git, Jenkins, PostgreSQL
+Cloud: AWS EC2, S3, Lambda, RDS, CloudFormation
+
+EDUCATION:
+Bachelor of Science in Computer Science
+University of Technology, Graduated 2018
+GPA: 3.8/4.0
+
+PROJECTS:
+- Machine Learning Pipeline: Built end-to-end ML pipeline for sales forecasting
+- Cloud Migration: Led migration of legacy systems to AWS cloud infrastructure
+- API Development: Created REST APIs serving 100k+ daily requests
+
+CERTIFICATIONS:
+- AWS Certified Solutions Architect
+- Google Cloud Professional Data Engineer
